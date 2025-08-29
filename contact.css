@@ -1,0 +1,34 @@
+header{
+background-color:beige;
+text-align: center;
+margin: 5px auto;
+border: 5px solid rgb(0, 0, 0) ;
+border-radius: 40px;
+padding: 10px;
+
+}
+main{
+background-color:seashell;
+border: 5px solid black;
+border-radius: 40px;
+padding: 20px;
+}
+div{
+background-color: beige;
+border: 5px solid black;
+padding: 10px;
+border-radius: 30px;
+margin: 5px;
+
+}
+form{
+background-color: beige;
+border: 5px solid black;
+padding: 10px;  
+border-radius: 30px; 
+margin: 5px; 
+
+}
+header:hover{
+    background-color: antiquewhite;
+}
